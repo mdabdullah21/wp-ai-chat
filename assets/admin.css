@@ -1,0 +1,20 @@
+.svc-admin .svc-admin-title { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+.svc-admin .svc-admin-title .dashicons { font-size: 28px; width: 28px; height: 28px; color: #2271b1; }
+.svc-admin .svc-status { font-size: 12px; font-weight: 600; padding: 3px 10px; border-radius: 99px; }
+.svc-admin .svc-status.is-on { background: #ecfdf3; color: #067647; }
+.svc-admin .svc-status.is-off { background: #fef3f2; color: #b42318; }
+.svc-admin .svc-status.is-info { background: #eff6ff; color: #1d4ed8; }
+.svc-admin .svc-card { background: #fff; border: 1px solid #dcdcde; border-radius: 12px; padding: 8px 24px 16px; margin-top: 16px; max-width: 980px; }
+.svc-admin .svc-faq { border: 1px solid #e5e7eb; border-radius: 10px; padding: 10px; margin-bottom: 10px; background: #fafafa; display: grid; gap: 6px; }
+.svc-admin .svc-faq-del { justify-self: start; color: #b42318; }
+.svc-admin .svc-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(170px, 1fr)); gap: 12px; margin: 16px 0; max-width: 1100px; }
+.svc-admin .svc-stat { background: #fff; border: 1px solid #dcdcde; border-radius: 12px; padding: 14px 16px; display: flex; flex-direction: column; gap: 2px; }
+.svc-admin .svc-stat small { color: #646970; } .svc-admin .svc-stat b { font-size: 24px; } .svc-admin .svc-stat em { font-size: 11px; color: #646970; }
+.svc-admin .svc-badge { background: #fef7e6; color: #8a5a00; font-size: 11px; padding: 1px 8px; border-radius: 99px; font-weight: 600; }
+.svc-admin .svc-meta { display: flex; flex-wrap: wrap; gap: 8px 24px; padding: 14px 20px; }
+.svc-admin .svc-transcript { display: flex; flex-direction: column; gap: 10px; padding: 20px; }
+.svc-admin .svc-t-row { display: flex; flex-direction: column; max-width: 75%; }
+.svc-admin .svc-t-row.is-user { align-self: flex-end; align-items: flex-end; }
+.svc-admin .svc-t-bubble { padding: 10px 14px; border-radius: 14px; background: #f0f0f1; line-height: 1.5; }
+.svc-admin .svc-t-row.is-user .svc-t-bubble { background: #2271b1; color: #fff; }
+.svc-admin .svc-t-row small { color: #8c8f94; margin-top: 3px; }
